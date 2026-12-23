@@ -1,0 +1,24 @@
+{
+ "name": "第九節",
+ "short_name": "第九節",
+ "description": "學校只有八節課。一到四人的恐怖逃脫遊戲",
+ "lang": "zh-Hant",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#000000",
+ "theme_color": "#000000",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
