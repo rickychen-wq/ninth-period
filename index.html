@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>第九節</title>
+<meta name="claude:search" content="第九節 is a first-person 3D horror escape game set in a sealed Taiwanese school at night. The player wakes up locked in a detention cell, crawls out through a hole, searches the rooms for fuses, keys and tools, solves the gate code, and runs and hides from a ghost teacher who patrols, chases, breaks doors and takes roll call when the bell rings. Dark, realistic, jump scares, plays on phone or computer; a stealth survival game in the same genre as Granny.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#000000">
+  <script type="module" crossorigin src="./assets/index-BjHcjR97.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C3qeOQPS.css">
+</head>
+<body>
+<div id="app">
+<canvas id="c"></canvas>
+<div id="hud">
+  <div id="nt"></div><div class="dot"></div><svg class="ring" viewBox="0 0 58 58"><circle cx="29" cy="29" r="25"/><circle cx="29" cy="29" r="25"/></svg>
+  <div class="pill gl"></div><div class="toast gl"></div>
+  <button class="goal gl" id="bM" aria-label="地圖"><svg viewBox="0 0 24 24"><path d="M9 4 3.500 6.500v13L9 17l6 3 5.500-2.500v-13L15 7 9 4zM9 4v13M15 7v13"/></svg><span></span><div class="lk"><i></i><i></i><i></i></div></button><div class="stk"></div><div class="mt"></div>
+  <div class="eye"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.600 6.500-10 6.500S2 12 2 12z"/><circle cx="12" cy="12" r="2.600" fill="#fff"/></svg></div>
+  <div class="bell gl"><b>鐘響了</b><em>25</em><br><span>回到座位，或是躲起來</span></div>
+  <div class="arc"><i></i></div><div class="inv"></div><div class="joy gl"><i></i></div>
+  <button class="ib gl" id="bP" aria-label="暫停"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+  <button class="ib gl" id="bS" aria-label="喊隊友"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l7 4V6l-7 4zM17.500 9a4.200 4.200 0 0 1 0 6M20 6.500a8 8 0 0 1 0 11"/></svg></button>
+  <button class="ib gl" id="bL" aria-label="手電筒"><svg viewBox="0 0 24 24"><path d="M8 3h8v3.500l-2 3V20a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V9.500l-2-3zM8 6.500h8M12 12.500v2"/></svg></button>
+  <button class="ib gl" id="bC" aria-label="蹲下"><svg viewBox="0 0 24 24"><circle cx="13.500" cy="5" r="2.200"/><path d="M12 9.500 8.500 12l4 2.500L10 20M12.500 14.500 17 16v4M12 9.500l4 2.500"/></svg></button>
+  <button class="ib gl" id="bA" aria-label="互動"><svg viewBox="0 0 24 24"><path d="M8.500 12.500V6a1.500 1.500 0 0 1 3 0v5m0-1.500V4.500a1.500 1.500 0 0 1 3 0V11m0-4.500a1.500 1.500 0 0 1 3 0V14c0 4-2 6.500-5.500 6.500-3 0-4.300-1.300-5.700-3.700L4.500 13.500c-.8-1.400 1-2.600 2.100-1.400l1.900 2"/></svg></button>
+  <button class="ib gl" id="bB" aria-label="憋氣"><span>憋氣</span></button>
+</div>
+<div class="sub1"></div>
+<section class="scr" id="menu" data-p="a">
+  <div class="shr"><claude-share></claude-share></div>
+  <div class="tt"><h1>第九節</h1><p>學校只有八節課</p></div>
+  <div class="pns"><div class="pn gl pa">
+    <div class="row1"><label class="fld"><span>名字</span><input id="nm" maxlength="8" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="她會用這個點名"></label><div class="seg" id="ch" aria-label="角色"><i></i><button data-v="boy">男生</button><button data-v="girl">女生</button></div></div>
+    <div class="seg" id="df"><i></i><button data-v="easy">旁聽</button><button data-v="normal">正課</button><button data-v="hard">補考</button></div>
+    <div class="hint" id="dh"></div>
+    <div class="row2"><button class="btn" id="go">自己玩</button><button class="btn" id="gc">一起玩</button></div><div class="row2"><button class="btn s" id="hwb">怎麼玩</button><button class="btn s" id="opt">設定</button></div>
+  </div>
+  <div class="pn gl pb"><div class="hd"><button class="bk" id="jb" aria-label="返回"><svg viewBox="0 0 24 24"><path d="M14.500 5 8 12l6.500 7"/></svg></button><h2>一起玩</h2></div>
+    <p class="hint l">最多四個人，每個人用自己的手機或電腦。有人被抓走，去禁閉室外面拉開門閂就能放他出來。</p>
+    <button class="btn" id="mk">開房間</button><div class="or"><span>朋友已經開好了</span></div>
+    <label class="cod" id="cd"><b></b><b></b><b></b><b></b><input id="ci" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="房號"></label><button class="btn s" id="jn">進房間</button><div class="hint er" id="je"></div>
+  </div>
+  <div class="pn gl pc_"><div class="hd"><button class="bk" id="rb" aria-label="離開房間"><svg viewBox="0 0 24 24"><path d="M14.500 5 8 12l6.500 7"/></svg></button><h2>房間</h2><em id="rc"></em><button class="sh" id="rs2"><svg viewBox="0 0 24 24"><path d="M12 15V4M8 7.500 12 3.500l4 4M6 11H5v9h14v-9h-1"/></svg><span>邀請</span></button></div>
+    <div class="sl4" id="sl"></div>
+    <div class="seg" id="rf"><i></i><button data-v="easy">旁聽</button><button data-v="normal">正課</button><button data-v="hard">補考</button></div><div class="hint" id="rh"></div>
+    <button class="btn" id="rg">開始</button>
+  </div></div>
+</section>
+<section class="scr mid" id="pause"><div class="pn gl">
+  <h2 id="pt">暫停</h2>
+  <div class="sets"><div class="set"><span>靈敏度</span><div class="rg" id="sSens" role="slider" tabindex="0" data-min="30" data-max="220"><i></i><b></b></div></div>
+  <div class="set"><span>音量</span><div class="rg" id="sVol" role="slider" tabindex="0" data-min="0" data-max="100"><i></i><b></b></div></div>
+  <div class="set"><span>亮度</span><div class="rg" id="sGam" role="slider" tabindex="0" data-min="70" data-max="160"><i></i><b></b></div></div>
+  <div class="set"><span>畫質</span><div class="seg" id="sQ" style="flex:1"><i></i><button data-v="auto">自動</button><button data-v="high">高</button><button data-v="low">省電</button></div></div>
+  <div class="set"><span>鏡頭晃動</span><div class="seg" id="sSw" style="flex:1"><i></i><button data-v="off">關</button><button data-v="low">低</button><button data-v="full">高</button></div></div>
+  <div class="set"><span style="width:auto">減少閃光</span><button class="sw" id="sFl" aria-label="減少閃光"></button></div></div>
+  <div class="acts"><p class="hint live">遊戲沒有停，她還在走</p><button class="btn" id="rs">繼續</button><button class="btn s" id="qt">回主選單</button></div>
+</div></section>
+<section class="scr mid" id="how"><div class="pn gl"><h2>怎麼玩</h2><p class="lead"><b>打開川堂的大門，離開學校。想先認路就選旁聽，裡面沒有鬼。</b><span class="t1">左半邊拖曳走路，推到底是跑；右半邊拖曳轉頭，點一下互動。</span><span class="t2">WASD 走路，Shift 跑，滑鼠轉頭，E 互動，F 手電筒，C 蹲下，空白鍵憋氣，M 地圖。</span></p><div class="hw"><div><svg viewBox="0 0 24 24"><path d="M13 4a2 2 0 1 0 0 .01M8 21l3-6-2.500-3 1.500-4.500 3.500 1L16 11h3M11 15l3 2 .5 4M7 12l1.500-4"/></svg><p><b>被她看到</b>跑過轉角，把門關上，再找地方躲。只要她沒看到你躲進去，就甩得開。</p></div><div><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="1.500"/><path d="M12 3v18M9.500 11v2M14.500 11v2"/></svg><p><b>躲起來以後</b>她靠近時按住憋氣，不要轉頭。撐過去她就會走。</p></div><div><svg viewBox="0 0 24 24"><path d="M4 20V5h16v15M9 20v-4a3 3 0 0 1 6 0v4"/></svg><p><b>牆角的洞</b>蹲著鑽過去，她過不來，可是會繞路。</p></div><div><svg viewBox="0 0 24 24"><path d="M9 9h6v10.500a1.500 1.500 0 0 1-1.500 1.500h-3A1.500 1.500 0 0 1 9 19.500zM12 9V5M9.500 5h5M14.500 5l4 2.500M9 13h6"/></svg><p><b>滅火器</b>等她撲過來再噴，她會停住幾秒。</p></div><div><svg viewBox="0 0 24 24"><path d="M6 17h12l-1.500-2.500V10a4.500 4.500 0 0 0-9 0v4.500zM10.500 20h3"/></svg><p><b>鐘響的時候</b>回教室坐好不要動，或是躲起來。</p></div><div><svg viewBox="0 0 24 24"><path d="M5 21V3h14v18M9 3v18M15 3v18M5 9h14M5 15h14"/></svg><p><b>被抓到</b>會被拖回禁閉室，東西還在，牆上多一行提示。次數用完就退學。</p></div></div><button class="btn" id="hwx">知道了</button></div></section>
+<section class="scr mid" id="cal"><div class="pn gl"><h2>先調一下亮度</h2><p>拉到左邊的臉剛好看得見，右邊的看不見。</p><div class="cf"><div><svg viewBox="0 0 100 120"><path d="M50 8C24 8 14 30 14 58c0 26 4 46 10 56h52c6-10 10-30 10-56C86 30 76 8 50 8z" class="hr"/><path d="M50 26c-15 0-21 12-21 28 0 22 11 38 21 38s21-16 21-38c0-16-6-28-21-28z" class="fc"/><circle cx="41" cy="54" r="5.500" class="ho"/><circle cx="59" cy="54" r="5.500" class="ho"/><path d="M37 74c8 7 18 7 26 0-6 13-20 13-26 0z" class="ho"/></svg></div><div><svg viewBox="0 0 100 120"><path d="M50 8C24 8 14 30 14 58c0 26 4 46 10 56h52c6-10 10-30 10-56C86 30 76 8 50 8z" class="hr"/><path d="M50 26c-15 0-21 12-21 28 0 22 11 38 21 38s21-16 21-38c0-16-6-28-21-28z" class="fc"/><circle cx="41" cy="54" r="5.500" class="ho"/><circle cx="59" cy="54" r="5.500" class="ho"/><path d="M37 74c8 7 18 7 26 0-6 13-20 13-26 0z" class="ho"/></svg></div></div><div class="rg" id="sCal" role="slider" tabindex="0" data-min="70" data-max="160"><i></i><b></b></div><button class="btn" id="calx">好了</button></div></section>
+<section class="scr mid" id="map"><div class="pn gl"><svg viewBox="-.6 -.6 37.200 31.700"></svg><div class="mi"><h2>校園平面圖</h2><p></p></div></div></section>
+<section class="scr mid" id="note"><div class="pn"></div><div class="tap">點一下收起來</div></section>
+<section class="scr mid" id="pad"><div class="pn gl"><div class="hd"><h2>大門密碼</h2><div class="dsp"><b></b><b></b><b></b><b></b></div><p>各班缺席人數，照巡堂順序</p></div><div class="ks"></div></div></section>
+<section class="scr" id="over"><div class="st"></div><div class="cn"></div><p></p><div class="seatmap"></div><div class="ac"><button class="btn" id="ag">再來一次</button><button class="btn s" id="hm">回主選單</button></div></section>
+<section class="scr mid" id="wait"><div><h2>你出來了</h2><p></p><em></em><small></small></div></section>
+<div id="say" class="gl"></div>
+<section class="scr on" id="load"><div class="in"><b>第九節</b><div class="bar"><i></i></div><p>正在關燈</p></div></section>
+<section class="scr" id="turn"><div><svg viewBox="0 0 64 64"><rect x="19" y="8" width="26" height="48" rx="6"/><path d="M29 50h6"/></svg><p>把手機轉橫</p></div></section>
+</div>
+</body>
+</html>
